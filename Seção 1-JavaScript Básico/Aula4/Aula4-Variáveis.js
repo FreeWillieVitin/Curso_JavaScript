@@ -2,7 +2,7 @@
 
 let nome = 'Kleber'; //Let é uma declaração que aponta que um valor é variável
 let nome2 = 'Marieli';
-let nome3; //Let cria a variável mas não é necessário declarar um valor diretamente a ela podendo ser declarado em outro momento
+let nome3; //Let cria a variável mas não é necessário declarar um valor diretamente a ela, podendo ser declarado em outro momento
 
 let data = 1998;
 let data2 = 2019;
