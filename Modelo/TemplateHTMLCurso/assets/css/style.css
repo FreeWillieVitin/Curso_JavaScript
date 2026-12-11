@@ -1,0 +1,112 @@
+/* 
+  Exemplo de um CSS simples para um formulário de inscrição, com cada parte comentada,
+  explicando o comando faz.
+*/
+
+/*Importa a fonte do Google Fonts*/
+/*:root define variáveis CSS*/
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap'); /* Importa a fonte Open Sans do Google Fonts */
+:root { /* Variáveis CSS - As variaveis devem começar com o dois traços */
+  --primary-color: rgb(17, 86, 102); /* Cor primária */
+  --primary-color-darker: rgb(9, 48, 56); /* Cor primária mais escura */
+}
+
+/*O * é o seletor universal que estiliza todos os elementos*/
+/*O box-sizing é a propriedade que define o modelo de caixa do elemento*/
+/*O outline é a propriedade que define a borda do elemento*/
+* { /* Seletor universal */
+  box-sizing: border-box; /*O box-sizing faz com que o padding e border sejam incluidos na largura total do elemento */
+  outline: 0; /* Remove a borda azul que aparece em volta dos elementos quando clicados */
+}
+
+/*O body é o seletor que estiliza a tag body*/
+/*O margin é a propriedade que define a margem do elemento*/
+/*O padding é a propriedade que define o espaçamento interno do elemento*/
+/*O background é a propriedade que define a cor de fundo do elemento*/
+/*O font-family é a propriedade que define a fonte do elemento*/
+/*O font-size é a propriedade que define o tamanho da fonte do elemento*/
+/*O line-height é a propriedade que define o espaçamento entre linhas do elemento*/
+body { /* A tag body afeta toda a tela */
+  margin: 0; /* Remove a margem padrão do body */
+  padding: 0; /* Remove o padding padrão do body */
+  background: var(--primary-color); /* Cor de fundo */
+  font-family: 'Open sans', sans-serif; /* Fonte do Google Fonts */
+  font-size: 1.3em; /* Tamanho da fonte */
+  line-height: 1.5em; /* Espaçamento entre linhas */
+}
+
+/*O .container é o seletor que estiliza a div com a classe container*/
+/*O max-width é a propriedade que define a largura máxima do elemento*/
+/*O margin é a propriedade que define a margem do elemento*/
+/*O background é a propriedade que define a cor de fundo do elemento*/
+/*O padding é a propriedade que define o espaçamento interno do elemento*/
+/*O border-radius é a propriedade que define o arredondamento das bordas do elemento*/
+.container { /* Classe container */
+  max-width: 640px; /* Largura máxima */
+  margin: 50px auto; /* Centraliza horizontalmente */
+  background: #fff; /* Cor de fundo */
+  padding: 20px; /* Espaçamento interno */
+  border-radius: 10px; /* Bordas arredondadas */
+}
+
+div.tabela {
+  display: flex; /* Flexbox */
+  gap: 180px; /* Espaçamento entre os itens */
+  align-items: flex-start; /* Alinha os itens ao início do eixo cruzado (topo) */
+}
+
+div.tabela p {
+  margin: 2px 0; /* Margem vertical, o 2px significa que a margem superior e inferior é de 2px e o 0 significa que a margem lateral é de 0px */
+  margin-bottom: 8px; /* Margem inferior */
+}
+
+/*O form input, form label e form button são seletores que estilizam os elementos do formulário*/
+/*O display é a propriedade que define o tipo de exibição do elemento*/
+/*O width é a propriedade que define a largura do elemento*/
+/*O margin-bottom é a propriedade que define a margem inferior do elemento*/
+form input, form label, form button { /* Estilização dos elementos do formulário */
+  display: block; /* Faz com que os elementos fiquem um embaixo do outro */
+  width: 100%; /* Largura total */
+  margin-bottom: 10px; /* Espaçamento entre os elementos */
+}
+ /*O form input é o seletor que estiliza o campo do formulário*/
+ /*O font-size é a propriedade que define o tamanho da fonte do elemento*/
+ /*A height é a propriedade que define a altura do elemento*/
+ /*O padding é a propriedade que define o espaçamento interno do elemento*/
+form input { /* Estilização dos campos de input */
+  font-size: 24px; /* Tamanho da fonte */
+  height: 50px; /* Altura do campo */
+  padding: 0 20px; /* Espaçamento interno */
+}
+ /*O form input é o seletor que estiliza o campo do formulário*/
+ /*O :focus é um seletor que aplica o estilo quando o campo está em foco*/
+ /*O outline é a propriedade que define a borda do elemento*/
+form input:focus { /* Estilização do campo quando está em foco */
+  outline: 1px solid var(--primary-color); /* Borda azul quando o campo está em foco */
+}
+
+/*O form label é o seletor que estiliza o label do formulário*/
+/*O border é a propriedade que define a borda do elemento*/
+/*O color é a propriedade que define a cor do elemento*/
+/*O font-size é a propriedade que define o tamanho da fonte do elemento*/
+/*O font-weight é a propriedade que define o peso da fonte do elemento*/
+/*height é a propriedade que define a altura do elemento*/
+/*cursor é a propriedade que define o cursor do mouse quando passa em cima do elemento*/
+/*O margin-top é a propriedade que define a margem superior do elemento*/
+form button { /* Estilização do botão */
+  border: none; /* Remove a borda padrão */
+  background: var(--primary-color); /* Cor de fundo */
+  color: #fff; /* Cor da fonte */
+  font-size: 18px; /* Tamanho da fonte */
+  font-weight: 700; /* Negrito */
+  height: 50px; /* Altura do botão */
+  cursor: pointer; /* Muda o cursor para pointer quando passa o mouse em cima */
+  margin-top: 30px; /* Espaçamento acima do botão */
+}
+
+/*O form button é o seletor que estiliza o botão do formulário*/
+/*O :hover é um seletor que aplica o estilo quando o mouse está em cima do elemento*/
+/*O background é a propriedade que define a cor de fundo do elemento*/
+form button:hover { /* Estilização do botão quando o mouse está em cima */
+  background: var(--primary-color-darker); /* Cor de fundo mais escura quando o mouse está em cima */
+}
